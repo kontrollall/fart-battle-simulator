@@ -1,0 +1,54 @@
+
+local Library = loadstring(Game:HttpGet("https://raw.githubusercontent.com/bloodball/-back-ups-for-libs/main/wizard"))()
+local Window = Library:NewWindow("Script")
+ 
+local Tab = Window:NewSection("Credits: TGMANKASKE")
+
+Tab:CreateToggle("Auto Click", function(no)
+_G.Getsd = no
+while _G.Getsd== true do
+    wait() 
+
+                 game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Click"):FireServer()
+                 game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Click"):FireServer()
+                 game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Click"):FireServer()
+end
+end)
+
+Tab:CreateToggle("Auto Rebirth", function(no)
+_G.Getsg = no
+while _G.Getsg== true do
+    wait() 
+
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Rebirth"):FireServer()
+
+end
+end)
+
+
+Tab:CreateToggle("Auto Win", function(no)
+_G.GetWins = no
+while _G.GetWins== true do
+    wait() 
+
+local args = {
+	true
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Fight"):FireServer(unpack(args))
+
+end
+end)
+
+local Tab = Window:NewSection("Links")
+
+Tab:CreateButton("Discord GP", function()
+
+  setclipboard('https://discord.gg/esYJzYnsfC')
+
+end)
+                     
+Tab:CreateButton("Youtube CH", function()
+
+  setclipboard('https://www.youtube.com/@TGMANKASKE')
+
+end)
